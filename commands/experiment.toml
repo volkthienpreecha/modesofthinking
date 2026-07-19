@@ -1,0 +1,7 @@
+description = "Design the smallest test that can change the decision."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `experiment` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

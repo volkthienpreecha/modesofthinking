@@ -1,0 +1,7 @@
+description = "Estimate ranges, scenarios, confidence, and evidence that would update the forecast."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `forecast` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

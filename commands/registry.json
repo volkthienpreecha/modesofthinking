@@ -1,0 +1,56 @@
+{
+  "version": "0.1.0",
+  "skill": "modes-of-thinking",
+  "commands": [
+    {
+      "name": "think",
+      "description": "Route a problem through the smallest useful set of reasoning lenses.",
+      "argument_hint": "<problem>"
+    },
+    {
+      "name": "deepthink",
+      "description": "Run the full ten-stage analysis for a consequential problem.",
+      "argument_hint": "<problem>"
+    },
+    {
+      "name": "council",
+      "description": "Convene two to four independent subagents and synthesize their disagreement.",
+      "argument_hint": "[agents=2|3|4] <problem>"
+    },
+    {
+      "name": "sweep",
+      "description": "Scan a problem through several disciplines without spawning subagents.",
+      "argument_hint": "<problem>"
+    },
+    {
+      "name": "reframe",
+      "description": "Represent a stuck problem in several materially different ways.",
+      "argument_hint": "<problem>"
+    },
+    {
+      "name": "decide",
+      "description": "Compare real options and recommend an action under uncertainty.",
+      "argument_hint": "<decision or options>"
+    },
+    {
+      "name": "forecast",
+      "description": "Estimate ranges, scenarios, confidence, and evidence that would update the forecast.",
+      "argument_hint": "<question and time horizon>"
+    },
+    {
+      "name": "redteam",
+      "description": "Find likely failure paths, abuse cases, and proportionate mitigations.",
+      "argument_hint": "<plan, system, or claim>"
+    },
+    {
+      "name": "experiment",
+      "description": "Design the smallest test that can change the decision.",
+      "argument_hint": "<assumption or proposal>"
+    },
+    {
+      "name": "debrief",
+      "description": "Compare a prior prediction with reality and update the working model.",
+      "argument_hint": "<prediction and outcome>"
+    }
+  ]
+}

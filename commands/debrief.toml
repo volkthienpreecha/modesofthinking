@@ -1,0 +1,7 @@
+description = "Compare a prior prediction with reality and update the working model."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `debrief` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

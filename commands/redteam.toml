@@ -1,0 +1,7 @@
+description = "Find likely failure paths, abuse cases, and proportionate mitigations."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `redteam` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

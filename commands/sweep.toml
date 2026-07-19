@@ -1,0 +1,7 @@
+description = "Scan a problem through several disciplines without spawning subagents."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `sweep` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

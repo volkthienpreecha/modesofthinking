@@ -1,0 +1,20 @@
+{
+  "name": "modesofthinking",
+  "interface": {
+    "displayName": "Modes of Thinking"
+  },
+  "plugins": [
+    {
+      "name": "modesofthinking",
+      "source": {
+        "source": "local",
+        "path": "./plugins/modesofthinking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

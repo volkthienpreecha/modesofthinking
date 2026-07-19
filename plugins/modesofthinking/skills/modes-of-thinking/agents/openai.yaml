@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modes of Thinking"
+  short_description: "Structured multi-perspective reasoning"
+  default_prompt: "Use $modes-of-thinking think to analyze this problem and recommend the next action."

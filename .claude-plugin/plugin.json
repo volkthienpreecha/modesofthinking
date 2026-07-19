@@ -1,0 +1,12 @@
+{
+  "name": "modesofthinking",
+  "version": "0.1.0",
+  "description": "Structured multi-perspective reasoning with bounded agent councils.",
+  "author": {
+    "name": "Pukaphol Thienpreecha",
+    "url": "https://github.com/volkthienpreecha"
+  },
+  "homepage": "https://github.com/volkthienpreecha/modesofthinking",
+  "repository": "https://github.com/volkthienpreecha/modesofthinking",
+  "license": "MIT"
+}

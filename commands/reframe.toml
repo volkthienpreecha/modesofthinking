@@ -1,0 +1,7 @@
+description = "Represent a stuck problem in several materially different ways."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `reframe` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

@@ -1,0 +1,15 @@
+{
+  "name": "modesofthinking",
+  "description": "A portable reasoning toolkit for decisions, forecasts, red teams, experiments, and bounded agent councils.",
+  "owner": {
+    "name": "Pukaphol Thienpreecha"
+  },
+  "plugins": [
+    {
+      "name": "modesofthinking",
+      "source": "./",
+      "description": "Structured multi-perspective reasoning with bounded agent councils.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+description = "Run the full ten-stage analysis for a consequential problem."
+prompt = """
+Activate the `modes-of-thinking` skill and run its `deepthink` mode. Follow that mode's workflow and output contract exactly.
+
+User request:
+{{args}}
+"""

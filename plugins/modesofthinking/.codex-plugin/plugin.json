@@ -1,0 +1,36 @@
+{
+  "name": "modesofthinking",
+  "version": "0.1.0",
+  "description": "Structured multi-perspective reasoning for decisions, forecasts, red teams, experiments, and bounded agent councils.",
+  "author": {
+    "name": "Pukaphol Thienpreecha",
+    "url": "https://github.com/volkthienpreecha"
+  },
+  "homepage": "https://github.com/volkthienpreecha/modesofthinking",
+  "repository": "https://github.com/volkthienpreecha/modesofthinking",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "reasoning",
+    "mental-models",
+    "multi-agent",
+    "decision-making"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Modes of Thinking",
+    "shortDescription": "Reason through hard problems from the right angles.",
+    "longDescription": "Classify the problem, select useful reasoning lenses, challenge the dominant frame, and finish with a decision or informative experiment. Includes a bounded council that can convene two to four independent subagents when the runtime supports them.",
+    "developerName": "Pukaphol Thienpreecha",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/volkthienpreecha/modesofthinking",
+    "defaultPrompt": [
+      "Use think mode to find the right frame for this problem.",
+      "Use council mode to challenge this decision.",
+      "Use experiment mode to design the smallest useful test."
+    ]
+  }
+}
