@@ -2,6 +2,8 @@
 
 Use a council only when independent contexts can uncover meaningfully different evidence, assumptions, or failure paths. Do not use it for routine questions, simple lookups, or work that one agent can verify directly.
 
+Read [efficiency-protocol.md](efficiency-protocol.md) before building the brief. A council should multiply independent judgment, not duplicate context and tool traffic.
+
 ## 1. Confirm the council size
 
 Recognize an inline count only in the form `agents=2`, `agents=3`, or `agents=4`.
@@ -30,16 +32,18 @@ Read [runtime-adapters.md](runtime-adapters.md) when tool names or platform beha
 
 ## 3. Build a neutral council brief
 
-Give every member the same factual packet:
+Build one compact evidence packet and give every member the same version:
 
 - the exact question or decision
 - desired outcome and time horizon
 - supplied evidence and verified context
+- source handles that let members inspect decisive evidence without copying full documents
 - constraints and non-goals
+- material unknowns
 - actions the council is not authorized to take
 - required response schema
 
-Do not include the chair's preferred answer or another member's conclusions.
+Do not include the chair's preferred answer or another member's conclusions. Reuse this packet rather than restating the entire conversation. If members need additional research, assign non-overlapping questions or source areas instead of asking every member to repeat the same broad search.
 
 ## 4. Assign dynamic perspectives
 
@@ -60,15 +64,15 @@ Require each member to return:
 
 ```text
 Perspective:
-Core claim:
-Evidence or mechanism:
-Key assumptions:
-Strongest objection:
-Recommended action or test:
+Core claim: up to 3 bullets
+Evidence or mechanism: up to 3 items with source handles
+Key assumptions: up to 3
+Strongest objection: 1
+Recommended action or test: 1
 Confidence:
 ```
 
-Keep members independent until every report is complete.
+Expand these defaults only when omitted evidence could change the decision. Keep members independent until every report is complete. For sequential waves, use the same frozen evidence packet unless a newly verified fact materially changes the question; if it does, give the same revision to every affected member.
 
 ## 6. Synthesize without voting
 
@@ -83,3 +87,5 @@ The chair must compare the reports rather than concatenate them. Return:
 7. **Uncertainty** — the evidence most likely to change the result.
 
 Do not use majority vote as the deciding rule. One well-supported minority finding can outweigh several repetitive opinions.
+
+Do not concatenate full member reports. Preserve their decisive evidence, disagreements, assumptions, and confidence. Run another tool or agent pass only for a disputed fact likely to change the recommendation, confidence, or proposed test.

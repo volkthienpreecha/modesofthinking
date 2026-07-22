@@ -44,6 +44,9 @@ def main() -> int:
         fail("Skill name is missing or invalid")
 
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    registry_version = data.get("version")
+    if not re.fullmatch(r"\d+\.\d+\.\d+", registry_version or ""):
+        fail(f"Command registry has an invalid version: {registry_version}")
     modes = [item["name"] for item in data["commands"]]
     if len(modes) != len(set(modes)):
         fail("Command registry contains duplicate modes")
@@ -76,9 +79,24 @@ def main() -> int:
         "main agent is the chair",
         "Do not permit nested delegation",
         "Never claim that subagents were spawned",
+        "Save context on transport and repetition, not on reasoning quality",
+        "Do not save tokens by hiding uncertainty",
     ):
         if required.lower() not in text.lower():
             fail(f"Council contract is missing: {required}")
+
+    efficiency_reference = SKILL.parent / "references" / "efficiency-protocol.md"
+    if not efficiency_reference.is_file():
+        fail("Efficiency protocol reference is missing")
+    efficiency_text = efficiency_reference.read_text(encoding="utf-8")
+    for required in (
+        "Retrieve progressively",
+        "compact evidence ledger",
+        "Make councils share evidence, not conclusions",
+        "decision-based stopping rules",
+    ):
+        if required.lower() not in efficiency_text.lower():
+            fail(f"Efficiency protocol is missing: {required}")
 
     versions = []
     for manifest in (
@@ -90,8 +108,19 @@ def main() -> int:
         versions.append(payload.get("version"))
         if payload.get("name") != "modesofthinking":
             fail(f"Wrong package name in {manifest}")
-    if versions != ["0.1.0", "0.1.0", "0.1.0"]:
+    if versions != [registry_version, registry_version, registry_version]:
         fail(f"Version mismatch: {versions}")
+
+    claude_marketplace = json.loads(
+        (ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8")
+    )
+    marketplace_versions = [
+        item.get("version")
+        for item in claude_marketplace.get("plugins", [])
+        if item.get("name") == "modesofthinking"
+    ]
+    if marketplace_versions != [registry_version]:
+        fail(f"Claude marketplace version mismatch: {marketplace_versions}")
 
     result = subprocess.run(
         [sys.executable, str(ROOT / "scripts" / "generate_adapters.py"), "--check"],

@@ -8,8 +8,8 @@
     {
       "name": "modesofthinking",
       "source": "./",
-      "description": "Structured multi-perspective reasoning with bounded agent councils.",
-      "version": "0.1.0"
+      "description": "Context-efficient multi-perspective reasoning with bounded agent councils.",
+      "version": "0.1.1"
     }
   ]
 }

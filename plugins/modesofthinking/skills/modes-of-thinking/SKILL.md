@@ -42,6 +42,20 @@ Also accept a platform command adapter such as `/council` or `/decide`. If the u
 
 Read [references/model-atlas.md](references/model-atlas.md) when lens selection is unclear, the user invokes `deepthink`, `sweep`, or `reframe`, or the task crosses several domains.
 
+## Protect the reasoning budget
+
+Save context on transport and repetition, not on reasoning quality. Spend the available budget on framing, competing explanations, decision-relevant evidence, uncertainty, synthesis, and verification.
+
+- Search or inspect an index before reading large sources in full. Start with metadata, filenames, headings, targeted queries, or bounded ranges; expand only when the narrower evidence is insufficient.
+- Load only the references and tool definitions needed for the current phase. Use deferred tool discovery when the runtime supports it.
+- Batch or parallelize independent read-only calls when safe. Use direct calls for adaptive investigation, approvals, mutations, and evidence that must remain visible for citation or review.
+- Request compact structured results and only the fields, rows, files, lines, or date ranges needed. Preserve source IDs, URLs, and file paths so evidence can be reopened without fetching it again.
+- Reuse verified evidence. Do not reread unchanged sources or send the same large context to several agents when a compact shared evidence packet will do.
+- After a research phase, carry forward the objective, decisive facts, assumptions, disagreements, uncertainty, provenance, and open questions. Drop duplicated excerpts, tool boilerplate, and narration of completed steps.
+- Stop gathering when another call is unlikely to change the conclusion, confidence, or next test. Do not stop before required evidence, material disagreements, or requested verification are resolved.
+
+Do not save tokens by hiding uncertainty, omitting contrary evidence, skipping validation, or compressing away user constraints. Read [references/efficiency-protocol.md](references/efficiency-protocol.md) for multi-source research, large files or datasets, repeated tool use, or any council.
+
 ## Maintain reasoning hygiene
 
 Separate these explicitly whenever they could be confused:

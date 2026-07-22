@@ -1,7 +1,7 @@
 {
   "name": "modesofthinking",
-  "version": "0.1.0",
-  "description": "Structured multi-perspective reasoning for decisions, forecasts, red teams, experiments, and bounded agent councils.",
+  "version": "0.1.1",
+  "description": "Context-efficient multi-perspective reasoning for decisions, forecasts, red teams, experiments, and bounded agent councils.",
   "author": {
     "name": "Pukaphol Thienpreecha",
     "url": "https://github.com/volkthienpreecha"
@@ -14,7 +14,9 @@
     "reasoning",
     "mental-models",
     "multi-agent",
-    "decision-making"
+    "decision-making",
+    "context-engineering",
+    "token-efficiency"
   ],
   "skills": "./skills/",
   "interface": {

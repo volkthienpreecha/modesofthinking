@@ -18,6 +18,8 @@ $modes-of-thinking <mode> [agents=N] <problem>
 
 It works with Codex, Claude Code, and Gemini CLI. It has no runtime dependencies, MCP servers, hooks, telemetry, or hidden services.
 
+It also protects the agent's finite context. Modes of Thinking spends tokens on competing explanations, evidence, uncertainty, and synthesis instead of repeatedly loading the same files, tool definitions, and council context.
+
 ## One problem is rarely just one problem
 
 Consider a simple question:
@@ -119,6 +121,21 @@ This makes council mode expensive enough to be valuable and constrained enough t
 The included atlas covers evidence, causality, systems, uncertainty, strategy, incentives, markets, engineering, human behavior, ethics, operations, and learning.
 
 The agent loads relevant lenses progressively. It is explicitly told to stop when another lens is unlikely to change the decision. More frameworks do not automatically produce more insight; often they produce repetition, false balance, and analysis paralysis.
+
+### 6. It saves tokens around the thinking, not from the thinking
+
+Most “token optimization” advice amounts to asking for a shorter answer. That can make the output cheaper while making the decision worse.
+
+Modes of Thinking targets the actual waste:
+
+- **Search before reading:** inspect indexes, metadata, headings, filenames, and bounded ranges before loading full sources.
+- **Load tools on demand:** use deferred tool discovery when the runtime supports it instead of carrying every tool definition in context.
+- **Batch predictable work:** group independent reads and use compact structured results rather than streaming every intermediate response into the conversation.
+- **Reuse evidence:** preserve source handles and a small decision-relevant evidence ledger so verified facts do not need to be fetched again.
+- **Compress between phases:** carry forward facts, assumptions, disagreements, uncertainty, and provenance; drop duplicate excerpts and completed-step narration.
+- **Share council packets:** every member gets the same compact neutral brief, while research questions are divided to prevent four agents from running the same search.
+
+The system explicitly forbids saving tokens by hiding uncertainty, dropping contrary evidence, skipping validation, or erasing user constraints. It makes no universal percentage-savings claim: real savings depend on the runtime, tools, source size, and task.
 
 ## What this replaces
 
@@ -224,6 +241,7 @@ What it can do is make the reasoning process more deliberate, more inspectable, 
 - One canonical Agent Skill in `skills/modes-of-thinking/`
 - Generated Claude and Gemini command adapters from one registry
 - Generated Codex marketplace package
+- Progressive context and tool-efficiency protocol
 - No external dependencies
 - No MCP servers or network services
 - No hooks
