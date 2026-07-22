@@ -42,6 +42,15 @@ def main() -> int:
         fail("SKILL.md must stay below 500 lines")
     if not re.search(r"^name: modes-of-thinking$", text, re.MULTILINE):
         fail("Skill name is missing or invalid")
+    description_match = re.search(r"^description: (.+)$", text, re.MULTILINE)
+    if not description_match:
+        fail("Skill description is missing")
+    description_words = description_match.group(1).split()
+    if len(description_words) > 40:
+        fail(f"Skill description exceeds the 40-word discovery budget: {len(description_words)}")
+    for mode in EXPECTED_MODES:
+        if mode not in description_match.group(1):
+            fail(f"Skill description is missing mode trigger: {mode}")
 
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     registry_version = data.get("version")

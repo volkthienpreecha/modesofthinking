@@ -1,6 +1,6 @@
 ---
 name: modes-of-thinking
-description: Route difficult questions through appropriate reasoning modes, challenge weak frames, compare decisions, forecast uncertainty, red-team plans, design experiments, review outcomes, or convene a bounded council of independent subagents. Use when the user invokes think, deepthink, council, sweep, reframe, decide, forecast, redteam, experiment, or debrief; when a consequential problem benefits from multiple perspectives; or when analysis is stuck in one frame.
+description: Use for difficult decisions or when the user invokes think, deepthink, council, sweep, reframe, decide, forecast, redteam, experiment, or debrief. Routes problems through fitting lenses, evidence hygiene, experiments, and bounded independent-agent councils.
 ---
 
 # Modes of Thinking
